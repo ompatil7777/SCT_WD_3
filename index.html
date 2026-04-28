@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game | SkillCraft</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>Tech Knowledge Quiz</h1>
+            <p>Test your web development skills!</p>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="header">
+                <div class="progress">Question <span id="current-q">1</span>/<span id="total-q">5</span></div>
+                <div class="timer">Time: <span id="time-left">15</span>s</div>
+            </div>
+            
+            <h2 id="question-text">Question goes here?</h2>
+            
+            <div id="options-container" class="options">
+                <!-- Options will be injected dynamically via JS -->
+            </div>
+
+            <button id="next-btn" class="btn hide">Next Question</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h2>Quiz Completed!</h2>
+            <div class="score-display">
+                Your Score: <span id="score">0</span> / <span id="max-score">5</span>
+            </div>
+            <p id="feedback-msg">Great job!</p>
+            <button id="restart-btn" class="btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
